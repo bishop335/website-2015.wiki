@@ -1,0 +1,1 @@
+This website is  web base service and solution to the underprivileged and the disadvantageous members of the society for them to have informative and technological support from all angle regardless of their disadvantageous stage of life. 
